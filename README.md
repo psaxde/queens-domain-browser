@@ -1,6 +1,6 @@
-# The Sleeping Crown
+# The Drowned Crown
 
-A small browser-first retro-fantasy action RPG prototype with code-generated visuals.
+A browser-first retro-fantasy action RPG with code-generated visuals, procedural dungeons, enemy AI, and an original story.
 
 ## Run locally
 
